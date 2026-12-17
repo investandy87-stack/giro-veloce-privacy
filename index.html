@@ -79,7 +79,7 @@
       <h1>🚐 Routix — Informativa sulla Privacy e Condizioni d'Uso</h1>
       <div class="sub">
         Applicazione Android: <strong>Routix</strong> (precedentemente pubblicata come <em>Giro Veloce</em>) ·
-        ID pacchetto: <code>it.giroveloce.pro</code> · Ultimo aggiornamento: 9 Dicembre 2026
+        ID pacchetto: <code>it.giroveloce.pro</code> · Ultimo aggiornamento: 17 Dicembre 2026
       </div>
     </header>
 
@@ -87,11 +87,13 @@
       <h2>1. Titolare, Continuità del Marchio e Finalità del Servizio</h2>
       <p>
         <strong>Routix</strong> (evoluzione internazionale dell'applicazione precedentemente denominata <em>Giro Veloce</em>, identificata su Google Play dal pacchetto tecnico <code>it.giroveloce.pro</code>) è uno strumento professionale di pianificazione e ottimizzazione percorsi multi-tappa pensato per corrieri, autisti e addetti alle consegne.
-        L'applicazione funziona <strong>senza obbligo di creazione di un account nominativo</strong> (nessuna richiesta di nome, cognome, numero di telefono o email personale per utilizzare l'app).
       </p>
       <p>
-        Per qualsiasi richiesta relativa alla privacy o all'assistenza utenti è possibile scrivere all'indirizzo email indicato nella scheda ufficiale dell'applicazione sul <strong>Google Play Store</strong>
-        (Contatto supporto: <strong>assistenza scheda Google Play — Routix</strong>).
+        Per consentire l'accesso all'applicazione, la gestione dell'account e della licenza su singolo dispositivo, la protezione da abusi e la sincronizzazione facoltativa dei <em>Giri Fissi settimanali</em>, l'app utilizza l'autenticazione sicura <strong>Google Sign-In ("Continua con Google" — OAuth 2.0)</strong>, trattando esclusivamente <strong>Nome</strong>, <strong>Indirizzo email</strong> e <strong>ID utente</strong> univoco (Firebase UID). Non viene richiesto alcun numero di telefono e nessun dato personale viene venduto o condiviso con terze parti per scopi pubblicitari o di marketing.
+      </p>
+      <p>
+        Per qualsiasi richiesta relativa alla privacy, all'esercizio dei diritti GDPR o all'assistenza utenti è possibile scrivere all'indirizzo email ufficiale di supporto:
+        <a href="mailto:support.routix@gmail.com"><strong>support.routix@gmail.com</strong></a>.
       </p>
     </section>
 
@@ -99,8 +101,12 @@
       <h2>2. Dati Trattati e Permessi del Dispositivo</h2>
       <ul>
         <li>
+          <strong>Dati dell'Account Google (Nome, Indirizzo email, ID utente — Google OAuth / Firebase Authentication):</strong>
+          raccolti al momento dell'accesso tramite <em>Continua con Google</em> esclusivamente per funzionalità dell'app, gestione dell'account e della sessione attiva, prevenzione di frodi/abusi (contatori giornalieri di sicurezza) e salvataggio Cloud facoltativo dei <em>Giri Fissi</em>. Tutti i dati viaggiano cifrati in transito tramite protocollo HTTPS/TLS e non vengono ceduti a terzi.
+        </li>
+        <li>
           <strong>Posizione Geografica (GPS in primo piano — <code>ACCESS_FINE_LOCATION</code>, <code>ACCESS_COARSE_LOCATION</code>, <code>FOREGROUND_SERVICE_LOCATION</code>):</strong>
-          la posizione viene utilizzata esclusivamente mentre l'app è aperta oppure mentre l'utente avvia volontariamente la modalità <em>Guida su Google Maps</em> con riquadro flottante attivo (notifica visibile <em>"Routix attivo su Maps"</em>), al solo scopo di centrare la mappa, calcolare il percorso ottimale e segnalare la vicinanza a eventuali sottopassi o ponti bassi. La posizione non viene mai raccolta in modo nascosto ad applicazione chiusa e non viene mai ceduta a terzi per scopi pubblicitari.
+          la posizione viene utilizzata esclusivamente mentre l'app è aperta oppure mentre l'utente avvia volontariamente la modalità <em>Guida su Google Maps</em> con riquadro flottante attivo (notifica visibile <em>"Routix attivo su Maps"</em>), al solo scopo di centrare la mappa, calcolare il percorso ottimale e segnalare la vicinanza a eventuali sottopassi o ponti bassi. La posizione non viene raccolta in modo nascosto ad applicazione chiusa e non viene ceduta a terzi per scopi pubblicitari.
         </li>
         <li>
           <strong>Microfono (<code>RECORD_AUDIO</code>):</strong>
@@ -108,7 +114,7 @@
         </li>
         <li>
           <strong>Fotocamera (<code>CAMERA</code>):</strong>
-          utilizzata esclusivamente su attivazione dell'utente per: (a) leggere localmente sul dispositivo tramite tecnologia on-device Google ML Kit gli indirizzi stampati sulle etichette dei pacchi e i codici QR di condivisione giro; (b) scattare foto promemoria facoltative del pacco/scaffale, salvate unicamente nella memoria privata interna del telefono e rimosse automaticamente a fine giro o al cambio giornata. Nessuna immagine o foto viene mai caricata o conservata su server remoti.
+          utilizzata esclusivamente su attivazione dell'utente per: (a) leggere localmente sul dispositivo tramite tecnologia on-device Google ML Kit gli indirizzi stampati sulle etichette dei pacchi e i codici QR di condivisione giro; (b) scattare foto promemoria facoltative del pacco/scaffale, salvate unicamente nella memoria privata interna del telefono e rimosse automaticamente a fine giro o al cambio giornata. Nessuna immagine o foto viene caricata o conservata su server remoti.
         </li>
         <li>
           <strong>Finestra sopra altre app (<code>SYSTEM_ALERT_WINDOW</code>):</strong>
@@ -121,19 +127,19 @@
       <h2>3. Archiviazione Locale, Sicurezza e Servizi Cloud</h2>
       <ul>
         <li><strong>Memoria locale sul telefono:</strong> tappe del giorno, indirizzi preferiti, note, eventuali foto promemoria dei pacchi (con pulizia automatica giornaliera e a fine giro) e cache temporanea delle coordinate (con scadenza automatica a 30 giorni) risiedono esclusivamente nella memoria interna dell'app sul dispositivo dell'utente.</li>
-        <li><strong>Autenticazione tecnica anonima e Cloud Europeo:</strong> per proteggere le comunicazioni e consentire il salvataggio facoltativo dei <em>Giri Fissi settimanali</em> e il conteggio giornaliero anti-abuso delle ottimizzazioni automatiche, l'app utilizza un identificativo tecnico anonimo tramite <strong>Google Firebase (regione Unione Europea — europe-west1)</strong> e un gateway sicuro cifrato via HTTPS/TLS (Cloudflare Workers).</li>
+        <li><strong>Autenticazione Firebase e Cloud Europeo:</strong> il profilo di autenticazione (Nome, Email e UID tramite Google Sign-In), lo stato della sessione/licenza, il salvataggio facoltativo dei <em>Giri Fissi settimanali</em> e i contatori tecnici giornalieri anti-abuso sono ospitati su <strong>Google Firebase (regione Unione Europea — europe-west1)</strong> e protetti in transito tramite connessioni cifrate HTTPS/TLS e gateway sicuro Cloudflare Workers.</li>
         <li><strong>Servizi cartografici e calcolo percorsi:</strong> per la ricerca degli indirizzi e il calcolo stradale vengono interrogati tramite connessione cifrata HTTPS i servizi di OpenStreetMap / OpenFreeMap, HERE Maps, Geoapify e Google Places, trasmettendo esclusivamente l'indirizzo o le coordinate strettamente necessarie al calcolo richiesto.</li>
       </ul>
     </section>
 
     <section class="danger" id="elimina-dati">
-      <h2>4. Eliminazione dei Dati Utente (Diritto alla Cancellazione)</h2>
+      <h2>4. Eliminazione dell'Account e dei Dati Utente (Diritto alla Cancellazione)</h2>
       <p>
-        L'utente ha il pieno controllo sui propri dati e può cancellare autonomamente e istantaneamente sia i dati sincronizzati nel Cloud (Giri Fissi e statistiche tecniche associate al proprio ID anonimo) sia tutti i dati e le foto locali sul telefono:
+        L'utente ha il pieno controllo sul proprio account e può cancellare autonomamente e istantaneamente sia l'account Google collegato a Routix e i dati sincronizzati nel Cloud (profilo utente, Giri Fissi, stato sessione e statistiche tecniche associate all'UID) sia tutti i dati e le foto locali sul telefono:
       </p>
       <ul>
-        <li><strong>Direttamente dall'app (immediato):</strong> apri il menu in alto a destra <strong>⋮</strong> &rarr; tocca <strong>🛡️ Privacy, Licenze e Dati</strong> &rarr; premi il pulsante rosso <strong>🗑️ ELIMINA TUTTI I MIEI DATI (CLOUD + TELEFONO)</strong> e conferma.</li>
-        <li><strong>Se hai già disinstallato l'app:</strong> tutti i dati locali sul telefono vengono rimossi automaticamente da Android al momento della disinstallazione; per richiedere la rimozione manuale di eventuali Giri Fissi residui sul Cloud puoi inviare una richiesta all'indirizzo email di assistenza riportato nella scheda Google Play Store di <em>Routix</em>.</li>
+        <li><strong>Direttamente dall'app (immediato):</strong> apri il menu in alto a destra <strong>⋮</strong> &rarr; nella sezione del tuo profilo premi <strong>Elimina Account e tutti i miei dati</strong> (oppure apri <strong>🛡️ Privacy, Licenze e Dati</strong> &rarr; <strong>🗑️ ELIMINA TUTTI I MIEI DATI</strong>) e conferma. L'account Firebase e tutti i dati Cloud e locali vengono rimossi subito in modo definitivo.</li>
+        <li><strong>Tramite richiesta via email (se hai già disinstallato l'app):</strong> tutti i dati locali sul telefono vengono rimossi automaticamente da Android alla disinstallazione. Per richiedere la cancellazione definitiva dell'account Routix e di tutti i dati Cloud associati senza reinstallare l'app, scrivi a <a href="mailto:support.routix@gmail.com?subject=Richiesta%20Eliminazione%20Account%20Routix"><strong>support.routix@gmail.com</strong></a> dall'indirizzo email utilizzato per il login: la rimozione integrale dell'account e dei relativi dati Cloud viene completata entro <strong>7 giorni lavorativi</strong>, senza ulteriore conservazione di dati personali.</li>
       </ul>
     </section>
 
@@ -158,14 +164,15 @@
     <section id="english-summary">
       <h2>7. English Summary — Privacy Policy &amp; Google Play Data Safety (Routix)</h2>
       <p>
-        <strong>Routix</strong> (formerly published as <em>Giro Veloce</em>, Android package ID <code>it.giroveloce.pro</code>) is a multi-stop route planner and delivery optimization app for couriers. No personal account, name, email, or phone number is required to use the application.
+        <strong>Routix</strong> (formerly published as <em>Giro Veloce</em>, Android package ID <code>it.giroveloce.pro</code>) is a multi-stop route planner and delivery optimization app for couriers. Official support &amp; privacy contact: <a href="mailto:support.routix@gmail.com"><strong>support.routix@gmail.com</strong></a>.
       </p>
       <ul>
-        <li><strong>Foreground Location (<code>ACCESS_FINE_LOCATION</code>, <code>FOREGROUND_SERVICE_LOCATION</code>):</strong> used only while the app is open or while the user actively runs the floating delivery panel over Google Maps (visible notification <em>"Routix active over Maps"</em>) to optimize stops and warn about low bridges. Never collected in the background when the app is closed, and never sold or shared for advertising.</li>
+        <li><strong>Account &amp; Personal Data (Google Sign-In / OAuth 2.0):</strong> Routix collects <strong>Name</strong>, <strong>Email address</strong>, and <strong>User ID</strong> (Firebase UID) via <em>Continue with Google</em> solely for app functionality, account and single-device session management, fraud/abuse prevention, and optional Weekly Fixed Routes cloud sync. No phone number is collected, all data is encrypted in transit via HTTPS/TLS, and no personal data is sold or shared with third parties for advertising.</li>
+        <li><strong>Foreground Location (<code>ACCESS_FINE_LOCATION</code>, <code>FOREGROUND_SERVICE_LOCATION</code>):</strong> used only while the app is open or while the user actively runs the floating delivery panel over Google Maps (visible notification <em>"Routix active over Maps"</em>) to optimize stops and warn about low bridges. Not collected in the background when the app is closed, and not sold or shared for advertising.</li>
         <li><strong>Microphone (<code>RECORD_AUDIO</code>):</strong> used only when the user taps the microphone button to dictate delivery addresses or short notes. No audio is stored on our servers.</li>
-        <li><strong>Camera (<code>CAMERA</code>):</strong> used only on user action for on-device parcel label OCR / QR route import (via Google ML Kit) and optional parcel reminder photos stored strictly in private on-device storage (automatically wiped at route completion / daily reset, never uploaded to any server).</li>
+        <li><strong>Camera (<code>CAMERA</code>):</strong> used only on user action for on-device parcel label OCR / QR route import (via Google ML Kit) and optional parcel reminder photos stored strictly in private on-device storage (automatically wiped at route completion / daily reset, not uploaded to remote servers).</li>
         <li><strong>Overlay Permission (<code>SYSTEM_ALERT_WINDOW</code>):</strong> used only when enabled by the user to display the compact stop control bar over Google Maps during active deliveries.</li>
-        <li><strong>Cloud &amp; Instant Data Deletion:</strong> optional Weekly Fixed Routes and daily anti-abuse optimization counters use an anonymous technical ID on <strong>Google Firebase (EU region — europe-west1)</strong> over HTTPS/TLS. Users can permanently delete all Cloud and local device data at any time inside the app via Menu <strong>⋮</strong> &rarr; <strong>🛡️ Privacy, Licenses &amp; Data</strong> &rarr; <strong>🗑️ DELETE ALL MY DATA (CLOUD + PHONE)</strong>, or by contacting the developer support email listed on the official Google Play Store page for <strong>Routix</strong>.</li>
+        <li><strong>Cloud, Account &amp; Data Deletion:</strong> account authentication, optional Weekly Fixed Routes, and daily anti-abuse counters are hosted on <strong>Google Firebase (EU region — europe-west1)</strong> over HTTPS/TLS. Users can permanently and instantly delete their account, Cloud data, and local device data inside the app via Menu <strong>⋮</strong> &rarr; <strong>Delete Account and all my data</strong> (or <strong>🛡️ Privacy, Licenses &amp; Data</strong> &rarr; <strong>🗑️ DELETE ALL MY DATA</strong>). If the app is already uninstalled, users can request full account and Cloud data deletion by emailing <a href="mailto:support.routix@gmail.com?subject=Routix%20Account%20Deletion%20Request"><strong>support.routix@gmail.com</strong></a> (completed within 7 business days, with no personal data retained).</li>
       </ul>
     </section>
   </div>
